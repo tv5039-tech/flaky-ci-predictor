@@ -245,3 +245,9 @@ data/processed/
 
 # Test and cache files
 .pytest_cache/
+
+# Generated model artifacts
+/artifacts/models/
+*.joblib
+*.pkl
+*.pickle
